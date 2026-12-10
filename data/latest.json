@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T16:28:45",
-  "data_through": "2026-12-10T16:28:45",
+  "generated_at": "2026-12-10T16:30:01",
+  "data_through": "2026-12-10T16:30:01",
   "device_id": "AU-02",
   "update_frequency": "30min",
   "sensors": {
@@ -13,10 +13,10 @@
     },
     "dht22": {
       "status": "ok",
-      "sample_time": "2026-12-10T16:23:46",
+      "sample_time": "2026-12-10T16:28:46",
       "values": {
         "enclosure_temperature_c": 10.7,
-        "enclosure_humidity_pct": 40.0
+        "enclosure_humidity_pct": 40.2
       }
     },
     "light": {
