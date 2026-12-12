@@ -1,8 +1,8 @@
 {
   "device_id": "AU-02",
-  "generated_at": "2026-12-12T08:30:01",
+  "generated_at": "2026-12-12T09:00:01",
   "window_start": "2026-12-06T00:00:00",
-  "data_through": "2026-12-12T08:30:01",
+  "data_through": "2026-12-12T09:00:01",
   "sampling": "last_valid_sample_per_hour",
   "series": {
     "water_temp": [
@@ -263,8 +263,8 @@
         "temperature_c": 8.5
       },
       {
-        "time": "2026-12-12T08:29:24",
-        "temperature_c": 8.687
+        "time": "2026-12-12T08:59:29",
+        "temperature_c": 8.812
       }
     ],
     "dht22": [
@@ -589,8 +589,8 @@
         "enclosure_humidity_pct": 39.4
       },
       {
-        "time": "2026-12-12T08:29:42",
-        "enclosure_temperature_c": 8.7,
+        "time": "2026-12-12T08:59:43",
+        "enclosure_temperature_c": 8.9,
         "enclosure_humidity_pct": 39.4
       }
     ],
@@ -756,8 +756,8 @@
         "illuminance_lux": 520.0
       },
       {
-        "time": "2026-12-12T08:24:43",
-        "illuminance_lux": 470.0
+        "time": "2026-12-12T08:54:47",
+        "illuminance_lux": 812.0
       }
     ],
     "inverter": [
@@ -1770,18 +1770,18 @@
         "daily_consumption_kwh": 0.0
       },
       {
-        "time": "2026-12-12T08:25:03",
-        "battery_voltage_v": 49.7,
+        "time": "2026-12-12T08:55:03",
+        "battery_voltage_v": 50.0,
         "battery_current_a": 0.0,
-        "battery_power_w": 14.0,
-        "battery_soc_est_pct": 54.17,
-        "pv_voltage_v": 86.4,
-        "pv_current_a": 0.0,
-        "pv_power_w": 2.0,
+        "battery_power_w": 0.0,
+        "battery_soc_est_pct": 56.67,
+        "pv_voltage_v": 85.5,
+        "pv_current_a": 0.5,
+        "pv_power_w": 47.0,
         "ac_output_voltage_v": 219.7,
         "ac_output_frequency_hz": 50.0,
         "ac_output_power_w": 0.0,
-        "daily_generation_kwh": 0.0,
+        "daily_generation_kwh": 0.1,
         "total_generation_kwh": 21.0,
         "daily_consumption_kwh": 0.0
       }
