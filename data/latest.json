@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-15T19:00:01",
-  "data_through": "2026-12-15T19:00:01",
+  "generated_at": "2026-12-15T19:30:01",
+  "data_through": "2026-12-15T19:30:01",
   "device_id": "AU-02",
   "update_frequency": "30min",
   "sensors": {
     "water_temp": {
       "status": "ok",
-      "sample_time": "2026-12-15T18:55:25",
+      "sample_time": "2026-12-15T19:25:31",
       "values": {
-        "temperature_c": 8.25
+        "temperature_c": 7.937
       }
     },
     "dht22": {
       "status": "ok",
-      "sample_time": "2026-12-15T18:57:55",
+      "sample_time": "2026-12-15T19:27:57",
       "values": {
-        "enclosure_temperature_c": 8.4,
-        "enclosure_humidity_pct": 38.4
+        "enclosure_temperature_c": 8.2,
+        "enclosure_humidity_pct": 38.5
       }
     },
     "light": {
       "status": "ok",
-      "sample_time": "2026-12-15T18:54:28",
+      "sample_time": "2026-12-15T19:24:30",
       "values": {
         "illuminance_lux": 0.0
       }
