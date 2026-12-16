@@ -1,8 +1,8 @@
 {
   "device_id": "AU-02",
-  "generated_at": "2026-12-17T05:00:01",
+  "generated_at": "2026-12-17T05:30:01",
   "window_start": "2026-12-11T00:00:00",
-  "data_through": "2026-12-17T05:00:01",
+  "data_through": "2026-12-17T05:30:01",
   "sampling": "last_valid_sample_per_hour",
   "series": {
     "water_temp": [
@@ -601,6 +601,10 @@
       {
         "time": "2026-12-17T04:57:34",
         "temperature_c": 7.0
+      },
+      {
+        "time": "2026-12-17T05:27:40",
+        "temperature_c": 6.937
       }
     ],
     "dht22": [
@@ -1348,6 +1352,11 @@
         "time": "2026-12-17T04:59:43",
         "enclosure_temperature_c": 7.3,
         "enclosure_humidity_pct": 40.3
+      },
+      {
+        "time": "2026-12-17T05:29:44",
+        "enclosure_temperature_c": 7.2,
+        "enclosure_humidity_pct": 39.9
       }
     ],
     "light": [
@@ -1944,7 +1953,11 @@
         "illuminance_lux": 0.0
       },
       {
-        "time": "2026-12-17T04:54:03",
+        "time": "2026-12-17T04:59:03",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T05:24:05",
         "illuminance_lux": 0.0
       }
     ],
