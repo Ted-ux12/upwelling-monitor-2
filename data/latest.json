@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-16T14:00:01",
-  "data_through": "2026-12-16T14:00:01",
+  "generated_at": "2026-12-16T14:30:01",
+  "data_through": "2026-12-16T14:30:01",
   "device_id": "AU-02",
   "update_frequency": "30min",
   "sensors": {
     "water_temp": {
       "status": "ok",
-      "sample_time": "2026-12-16T13:59:22",
+      "sample_time": "2026-12-16T14:29:29",
       "values": {
-        "temperature_c": 9.0
+        "temperature_c": 8.937
       }
     },
     "dht22": {
       "status": "ok",
-      "sample_time": "2026-12-16T13:58:53",
+      "sample_time": "2026-12-16T14:28:55",
       "values": {
-        "enclosure_temperature_c": 9.2,
-        "enclosure_humidity_pct": 47.3
+        "enclosure_temperature_c": 9.1,
+        "enclosure_humidity_pct": 47.4
       }
     },
     "light": {
       "status": "ok",
-      "sample_time": "2026-12-16T13:54:29",
+      "sample_time": "2026-12-16T14:24:31",
       "values": {
-        "illuminance_lux": 99.0
+        "illuminance_lux": 111.0
       }
     },
     "inverter": {
