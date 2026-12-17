@@ -1,8 +1,8 @@
 {
   "device_id": "AU-02",
-  "generated_at": "2026-12-17T07:00:01",
+  "generated_at": "2026-12-17T08:30:01",
   "window_start": "2026-12-11T00:00:00",
-  "data_through": "2026-12-17T07:00:01",
+  "data_through": "2026-12-17T08:30:01",
   "sampling": "last_valid_sample_per_hour",
   "series": {
     "water_temp": [
@@ -609,6 +609,14 @@
       {
         "time": "2026-12-17T06:58:00",
         "temperature_c": 6.75
+      },
+      {
+        "time": "2026-12-17T07:58:12",
+        "temperature_c": 6.562
+      },
+      {
+        "time": "2026-12-17T08:28:19",
+        "temperature_c": 6.562
       }
     ],
     "dht22": [
@@ -1366,6 +1374,16 @@
         "time": "2026-12-17T06:59:50",
         "enclosure_temperature_c": 6.9,
         "enclosure_humidity_pct": 38.7
+      },
+      {
+        "time": "2026-12-17T07:59:53",
+        "enclosure_temperature_c": 6.8,
+        "enclosure_humidity_pct": 37.6
+      },
+      {
+        "time": "2026-12-17T08:29:55",
+        "enclosure_temperature_c": 6.8,
+        "enclosure_humidity_pct": 37.9
       }
     ],
     "light": [
@@ -1970,8 +1988,16 @@
         "illuminance_lux": 0.0
       },
       {
-        "time": "2026-12-17T06:54:15",
-        "illuminance_lux": 13.0
+        "time": "2026-12-17T06:59:16",
+        "illuminance_lux": 24.0
+      },
+      {
+        "time": "2026-12-17T07:23:17",
+        "illuminance_lux": 117.0
+      },
+      {
+        "time": "2026-12-17T08:24:23",
+        "illuminance_lux": 323.0
       }
     ],
     "inverter": [
