@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-26T08:00:00",
-  "data_through": "2026-12-26T08:00:00",
+  "generated_at": "2026-12-26T08:30:00",
+  "data_through": "2026-12-26T08:30:00",
   "device_id": "AU-02",
   "update_frequency": "30min",
   "sensors": {
     "water_temp": {
       "status": "ok",
-      "sample_time": "2026-12-26T07:56:04",
+      "sample_time": "2026-12-26T08:26:12",
       "values": {
-        "temperature_c": 9.062
+        "temperature_c": 9.75
       }
     },
     "dht22": {
       "status": "ok",
-      "sample_time": "2026-12-26T07:55:54",
+      "sample_time": "2026-12-26T08:25:56",
       "values": {
-        "enclosure_temperature_c": 5.5,
-        "enclosure_humidity_pct": 35.7
+        "enclosure_temperature_c": 6.0,
+        "enclosure_humidity_pct": 34.5
       }
     },
     "light": {
       "status": "ok",
-      "sample_time": "2026-12-26T07:54:41",
+      "sample_time": "2026-12-26T08:23:45",
       "values": {
-        "illuminance_lux": 374.0
+        "illuminance_lux": 531.0
       }
     },
     "inverter": {
       "status": "ok",
-      "sample_time": "2026-12-26T07:55:04",
+      "sample_time": "2026-12-26T08:25:18",
       "values": {
         "battery_voltage_v": 47.7,
-        "battery_current_a": -0.4,
-        "battery_power_w": 19.0,
+        "battery_current_a": 0.0,
+        "battery_power_w": 14.0,
         "battery_soc_est_pct": 37.5,
         "pv_voltage_v": 0.0,
         "pv_current_a": 0.0,
